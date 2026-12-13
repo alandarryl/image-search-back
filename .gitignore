@@ -1,0 +1,31 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Données de l'utilisateur : jamais dans Git
+images/*
+!images/.gitkeep
+data/*
+!data/.gitkeep
+
+# Fichiers générés par les expériences
+embeddings.npy
+descriptions.json
+
+# Front Next.js (pour plus tard)
+node_modules/
+.next/
+out/
+
+# Éditeur / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

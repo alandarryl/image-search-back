@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sentence-transformers
+pillow
+numpy
+# Uniquement pour experiments/describe.py et bench_describe.py :
+ollama
